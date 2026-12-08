@@ -1,0 +1,35 @@
+
+import time
+import os
+
+def type_text(message):
+    print(message)
+    time.sleep(1)
+
+os.system("clear")
+
+print("=" * 45)
+type_text("       MARVEL CINEMATIC UNIVERSE")
+print("=" * 45)
+
+type_text("       PROJECT: DOOMSDAY")
+
+type_text("\n[WARNING] UNKNOWN THREAT DETECTED")
+type_text("[ALERT] EARTH IS IN DANGER")
+
+print("\nINITIATING FINAL COUNTDOWN...\n")
+
+for i in range(10, 0, -1):
+    print("              " + str(i))
+    time.sleep(1)
+
+os.system("clear")
+
+print("=" * 45)
+type_text("          AVENGERS ASSEMBLE!")
+print("=" * 45)
+
+type_text("       THE DOOMSDAY HAS BEGUN.")
+
+print("=" * 45)
+
