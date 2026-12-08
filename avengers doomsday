@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Avengers: Doomsday</title>
+    <style>
+        body {
+            background: radial-gradient(circle, #300000, #050505);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: red;
+            font-size: 55px;
+            text-shadow: 0 0 20px red;
+        }
+
+        h2 {
+            letter-spacing: 5px;
+        }
+
+        #countdown {
+            font-size: 100px;
+            color: red;
+            margin: 30px;
+        }
+
+        button {
+            background: darkred;
+            color: white;
+            border: 2px solid red;
+            padding: 15px 35px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        button:hover {
+            background: red;
+        }
+
+        #message {
+            font-size: 25px;
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>MARVEL FAN PROJECT</h2>
+
+    <h1>AVENGERS</h1>
+    <h2>DOOMSDAY</h2>
+
+    <p>THE WORLD NEEDS ITS HEROES</p>
+
+    <div id="countdown">10</div>
+
+    <button onclick="startCountdown()">
+        INITIATE COUNTDOWN
+    </button>
+
+    <p id="message"></p>
+
+    <script>
+        let timer;
+
+        function startCountdown() {
+            clearInterval(timer);
+
+            let number = 10;
+            document.getElementById("message").innerText =
+                "THREAT DETECTED...";
+
+            document.getElementById("countdown").innerText = number;
+
+            timer = setInterval(function() {
+                number--;
+
+                document.getElementById("countdown").innerText = number;
+
+                if (number <= 0) {
+                    clearInterval(timer);
+
+                    document.getElementById("countdown").innerText = "!";
+                    document.getElementById("message").innerText =
+                        "AVENGERS ASSEMBLE!";
+                }
+            }, 1000);
+        }
+    </script>
+
+</body>
+</html>
